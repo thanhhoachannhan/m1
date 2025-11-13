@@ -8,7 +8,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from contextlib import asynccontextmanager
 
 from .config import get_settings
-from .api.v1 import auth, users
+from .api.v1 import auth, users, monitoring
 from .infrastructure.persistence.database import engine
 
 # Settings
@@ -96,20 +96,10 @@ async def health_check():
     }
 
 
-# Metrics endpoint (for Prometheus)
-@app.get("/metrics", tags=["Monitoring"])
-async def metrics():
-    """
-    Metrics endpoint for Prometheus.
-    
-    TODO: Implement prometheus_client metrics collection
-    """
-    return {"message": "Metrics endpoint - TODO: implement"}
-
-
 # Include Routers
 app.include_router(auth.router, prefix="/api/v1")
 app.include_router(users.router, prefix="/api/v1")
+app.include_router(monitoring.router, prefix="")
 
 
 # Root endpoint
