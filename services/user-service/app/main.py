@@ -29,7 +29,7 @@ async def lifespan(app: FastAPI):
         - Cleanup resources
     """
     # Startup
-    print(f"🚀 Starting {settings.app_name}...")
+    print(f"[STARTUP] Starting {settings.app_name}...")
     print(f"   Environment: {settings.environment}")
     print(f"   Debug: {settings.debug}")
     print(f"   Port: {settings.service_port}")
@@ -37,7 +37,7 @@ async def lifespan(app: FastAPI):
     yield
     
     # Shutdown
-    print(f"🛑 Shutting down {settings.app_name}...")
+    print(f"[SHUTDOWN] Shutting down {settings.app_name}...")
     await engine.dispose()
 
 
@@ -70,7 +70,7 @@ async def global_exception_handler(request: Request, exc: Exception):
     
     Logs error and returns 500 response.
     """
-    print(f"❌ Unexpected error: {exc}")
+    print(f"[ERROR] Unexpected error: {exc}")
     return JSONResponse(
         status_code=status.HTTP_500_INTERNAL_SERVER_ERROR,
         content={
