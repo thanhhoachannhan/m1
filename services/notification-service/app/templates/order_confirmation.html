@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background: #4CAF50; color: white; padding: 20px; text-align: center; }
+        .content { padding: 20px; background: #f9f9f9; }
+        .footer { text-align: center; padding: 20px; font-size: 12px; color: #666; }
+        .button { background: #4CAF50; color: white; padding: 12px 24px; text-decoration: none; display: inline-block; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>✅ Đơn hàng đã được xác nhận!</h1>
+        </div>
+        <div class="content">
+            <h2>Cảm ơn bạn đã đặt hàng!</h2>
+            <p>Đơn hàng của bạn đã được tiếp nhận và đang được xử lý.</p>
+            
+            <h3>Thông tin đơn hàng:</h3>
+            <ul>
+                <li><strong>Mã đơn hàng:</strong> {{ order_number }}</li>
+                <li><strong>Tổng tiền:</strong> {{ total_amount }} VND</li>
+            </ul>
+            
+            <p>Chúng tôi sẽ thông báo cho bạn khi đơn hàng được giao.</p>
+            
+            <p style="text-align: center; margin-top: 30px;">
+                <a href="#" class="button">Xem chi tiết đơn hàng</a>
+            </p>
+        </div>
+        <div class="footer">
+            <p>© 2024 E-commerce Platform. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
+

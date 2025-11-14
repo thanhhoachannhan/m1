@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background: #2196F3; color: white; padding: 20px; text-align: center; }
+        .content { padding: 20px; background: #f9f9f9; }
+        .footer { text-align: center; padding: 20px; font-size: 12px; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🚚 Đơn hàng đang được giao!</h1>
+        </div>
+        <div class="content">
+            <h2>Đơn hàng của bạn đang trên đường giao đến!</h2>
+            <p>Đơn hàng <strong>{{ order_number }}</strong> đã được giao cho đơn vị vận chuyển.</p>
+            
+            <h3>Thông tin vận chuyển:</h3>
+            <ul>
+                <li><strong>Mã vận đơn:</strong> {{ tracking_number }}</li>
+            </ul>
+            
+            <p>Vui lòng chuẩn bị nhận hàng trong 2-3 ngày tới.</p>
+        </div>
+        <div class="footer">
+            <p>© 2024 E-commerce Platform. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
+

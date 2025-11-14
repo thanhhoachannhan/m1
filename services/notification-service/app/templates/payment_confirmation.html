@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; color: #333; }
+        .container { max-width: 600px; margin: 0 auto; padding: 20px; }
+        .header { background: #FF9800; color: white; padding: 20px; text-align: center; }
+        .content { padding: 20px; background: #f9f9f9; }
+        .footer { text-align: center; padding: 20px; font-size: 12px; color: #666; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💳 Thanh toán thành công!</h1>
+        </div>
+        <div class="content">
+            <h2>Cảm ơn bạn đã thanh toán!</h2>
+            <p>Thanh toán cho đơn hàng <strong>{{ order_number }}</strong> đã được xác nhận.</p>
+            
+            <h3>Chi tiết thanh toán:</h3>
+            <ul>
+                <li><strong>Số tiền:</strong> {{ amount }} VND</li>
+                <li><strong>Mã đơn hàng:</strong> {{ order_number }}</li>
+            </ul>
+            
+            <p>Đơn hàng của bạn sẽ được xử lý ngay.</p>
+        </div>
+        <div class="footer">
+            <p>© 2024 E-commerce Platform. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
+
